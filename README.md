@@ -1,3 +1,9 @@
+# Gameplay Trailer
+
+<a href="https://github.com/bastienFE/shoot-em-up/blob/main/Rendu/gameplay%20after.mp4">Vidéo</a>
+
+# Juice Map
+
 <div align="center">
 
 | | Effet | Vu en | Fait | Emplacement |
